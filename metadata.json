@@ -1,0 +1,6 @@
+{
+  "name": "Nhiệm vụ hôm nay",
+  "description": "Một ứng dụng năng suất hóa trò chơi nhập vai (gamification) giúp bạn hoàn thành nhiệm vụ, tích lũy kinh nghiệm, lên cấp và nhận phần thưởng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
